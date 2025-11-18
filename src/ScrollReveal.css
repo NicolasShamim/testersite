@@ -1,0 +1,43 @@
+.scroll-reveal {
+  margin: 20px 0;
+}
+
+.scroll-reveal-text {
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.word {
+  display: inline-block;
+}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap');
+
+.scroll-reveal {
+  margin: 0;
+  padding: 0;
+}
+
+.scroll-reveal-text {
+  font-size: 3.5rem;
+  line-height: 1.4;
+  font-weight: 400;
+  color: white;
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.02em;
+}
+
+.story-text {
+  font-size: 3.5rem;
+  line-height: 1.4;
+  font-weight: 400;
+  color: white !important;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.02em;
+}
+
+.word {
+  display: inline-block;
+  margin-right: 0.35em;
+}
